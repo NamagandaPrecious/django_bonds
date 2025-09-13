@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping</title>
+</head>
+<style>
+    .build{
+        background-color: #F5D2D2
+        ;
+    }
+    .grad{
+        background-color: #F8F7BA;
+    }
+</style>
+<body class="build">
+    <h1>Context on Get request</h1>
+    <p>My name is {{ name }} </p>
+    <p>My age is {{ age }}</p>
+    <!--Use of an if statement to satisfy a condition -->
+    <!-- it lets on add logic to the html and this is called control flow-->
+    {% if hasGraduated == True %}
+    <div class="grad">
+        <p>Congragulations on your achievement and for being consistent😘</p>
+    </div>
+    <!--use of an else if-->
+    {% else %}
+        <p>Good luck on your exams and hope you graduate</p>
+    {% endif %}
+
+</body>
+</html>
